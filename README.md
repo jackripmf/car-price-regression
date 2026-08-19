@@ -1,4 +1,4 @@
-# car_price_predict
+# Car Price Regression
 
 Предсказание рыночной стоимости автомобиля по его характеристикам с помощью линейной регрессии.
 
@@ -15,7 +15,7 @@
 
 ## Модель
 
-### Версия 1: Ручная линейная регрессия (`car_price.ipynb`)
+### Версия 1: Ручная линейная регрессия (`car_price_manual.ipynb`)
 
 - Нормальное уравнение для поиска весов
 - L2 регуляризация (Ridge) для борьбы с мультиколлинеарностью
@@ -41,21 +41,22 @@
 
 ## Запуск
 
-1. Откройте любой `.ipynb` файл в PyCharm или Jupyter Notebook
-2. Убедитесь, что файл `ds/data.csv` находится в папке рядом с ноутбуком
-3. Запускайте ячейки последовательно
+```bash
+pip install -r requirements.txt
+jupyter notebook
+```
+
+После запуска откройте `car_price_manual.ipynb` или `car_price_sklearn.ipynb`.
 
 ## Зависимости
 
-```
-pip install pandas numpy scikit-learn matplotlib seaborn
-```
+Зависимости зафиксированы в `requirements.txt`.
 
 ## Структура проекта
 
 ```
 car_price_predict/
-├── car_price.ipynb          # Ручная линейная регрессия (без sklearn)
+├── car_price_manual.ipynb   # Ручная линейная регрессия (без sklearn)
 ├── car_price_sklearn.ipynb  # Версия с sklearn (LinearRegression, Ridge)
 ├── car_price.py             # Старый .py файл (устарел)
 ├── ds/data.csv              # Исходный датасет
